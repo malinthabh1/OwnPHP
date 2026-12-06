@@ -1,0 +1,6 @@
+code,name,direction,target,actual
+EFF-01,Line efficiency %,HIGHER_BETTER,85,88.5
+DEF-02,Defects ppm,LOWER_BETTER,500,640
+OTD-03,On-time delivery %,HIGHER_BETTER,95,91
+MOI-04,Moisture %,BAND,4.0,4.2
+ABS-05,Absenteeism %,LOWER_BETTER,3,2.4

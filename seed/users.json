@@ -1,0 +1,6 @@
+[
+  {"id": 1, "name": "Amaya Perera", "role": "ADMIN", "plant": "Plant A", "active": true},
+  {"id": 2, "name": "Kasun Silva", "role": "REVIEWER", "plant": "Plant B", "active": true},
+  {"id": 3, "name": "Nimali Fernando", "role": "USER", "plant": "Plant A", "active": false},
+  {"id": 4, "name": "Ravi Kumar", "role": "USER", "plant": "Plant C", "active": true}
+]

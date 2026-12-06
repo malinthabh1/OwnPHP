@@ -1,0 +1,3 @@
+Line one: PHP stands for "PHP: Hypertext Preprocessor".
+Line two: It runs on the server.
+Line three: The browser only ever sees the output.
